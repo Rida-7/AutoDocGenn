@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+motor           # async MongoDB driver
+pyjwt
+bcrypt
+python-multipart
+python-jose    
+langchain
+langsmith
+PyPDF2
+langgraph
+python-dotenv
+langchain-google-genai
+langchain-gemini
+langchain_community
+fastapi
+uvicorn
+gradio
+fitz
+pymupdf 
